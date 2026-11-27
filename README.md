@@ -35,3 +35,20 @@ For community support, visit:
 
 https://cloud.google.com/storage/docs/resources-support#community
 
+## Ficha del proyecto
+
+Herramienta de línea de comandos en Python para Google Cloud Storage, basada en el repositorio oficial.
+
+### Contenido
+
+- [gslib](./gslib), [test](./test), [setup.py](./setup.py).
+
+### Uso
+
+Consulta las instrucciones originales de compilación e instalación para esta revisión. Los requisitos dependen de la plataforma de destino.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/mac2394q/gsutil)
+- [Proyecto del que deriva](https://github.com/GoogleCloudPlatform/gsutil)
+- Licencia de origen en [LICENSE](./LICENSE).
